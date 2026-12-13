@@ -6,7 +6,12 @@
  * @returns {string}
  */
 export function rgbToHex(r, g, b) {
-  const toHex = (v) => v.toString(16);
+  const toHex = (v) => {
+    if (!Number.isInteger(v) || v < 0 || v > 255) {
+      throw new RangeError(`Color channel must be an integer from 0 to 255, got ${v}`);
+    }
+    return v.toString(16).padStart(2, "0");
+  };
   return `#${toHex(r)}${toHex(g)}${toHex(b)}`;
 }
 

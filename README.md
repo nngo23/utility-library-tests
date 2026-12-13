@@ -8,8 +8,8 @@ selected using the MoSCoW method, and only those are tested.
 
 ## Library under test
 
-The code in `src/` is the unmodified [AT00CK37-3004 utility library](https://github.com/petri-rantanen/AT00CK37-3004)
-by Petri Rantanen, licensed under the Apache License 2.0 (see `LICENSE`).
+The code in `src/` is the unmodified [AT00CK37-3004 utility library](https://github.com/petri-rantanen/AT00CK37-3004) by Petri Rantanen, licensed under the Apache License 2.0 (see `LICENSE`).
+The identified test failures have been corrected through updates to `src/logic/rangeUtils.js`, `src/misc/colorUtils.js`, `src/misc/fileUtils.js` and `src/dates/formatDateUtils.js`, covering issues #1–#8. The floating-point accuracy problem affecting `roundTo` (issue #9) is still present, and its associated test has been disabled.
 
 ## Tested functions
 

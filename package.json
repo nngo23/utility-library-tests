@@ -1,0 +1,15 @@
+{
+  "name": "utility-library-tests",
+  "version": "1.0.0",
+  "description": "Unit tests for the AT00CK37-3004 JavaScript utility library, chosen around an Inkscape-like vector editor",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run --coverage"
+  },
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@vitest/coverage-v8": "^5.1.2",
+    "vitest": "^5.1.2"
+  }
+}

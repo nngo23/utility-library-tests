@@ -1,0 +1,14 @@
+# Dependencies and generated output
+node_modules/
+coverage/
+
+# Environment and OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Logs and editor files
+*.log
+.vscode/
+.idea/

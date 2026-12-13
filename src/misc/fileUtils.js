@@ -4,7 +4,8 @@
  * @returns {string}
  */
 export function getExtension(filename) {
-  return filename.split(".").pop();
+  const index = filename.lastIndexOf(".");
+  return index <= 0 ? "" : filename.slice(index + 1);
 }
 
 /**
@@ -13,7 +14,8 @@ export function getExtension(filename) {
  * @returns {string}
  */
 export function removeExtension(filename) {
-  return filename.split(".")[0];
+  const index = filename.lastIndexOf(".");
+  return index <= 0 ? filename : filename.slice(0, index);
 }
 
 /**

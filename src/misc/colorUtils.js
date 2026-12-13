@@ -21,7 +21,13 @@ export function rgbToHex(r, g, b) {
  * @returns {{r:number,g:number,b:number}}
  */
 export function hexToRgb(hex) {
-  const clean = hex.replace("#", "");
+  let clean = hex.replace("#", "");
+  if (clean.length === 3) {
+    clean = clean.split("").map((c) => c + c).join("");
+  }
+  if (!/^[0-9A-Fa-f]{6}$/.test(clean)) {
+    throw new Error(`Invalid HEX color: ${hex}`);
+  }
   return {
     r: parseInt(clean.slice(0, 2), 16),
     g: parseInt(clean.slice(2, 4), 16),

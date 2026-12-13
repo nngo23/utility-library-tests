@@ -1,6 +1,6 @@
 # Unit tests for the AT00CK37-3004 utility library
 
-[![Coverage Status](https://coveralls.io/repos/github/YOUR_USERNAME/YOUR_REPO/badge.svg?branch=main)](https://coveralls.io/github/YOUR_USERNAME/YOUR_REPO?branch=main)
+[![Coverage Status](https://coveralls.io/repos/github/nngo23/utility-library-tests/badge.svg?branch=main)](https://coveralls.io/github/nngo23/utility-library-tests?branch=main)
 
 Unit tests for a JavaScript utility library, written for a university software-testing exercise.
 The tests are designed around an imaginary Inkscape-like vector editor: ten functions were
@@ -13,14 +13,14 @@ by Petri Rantanen, licensed under the Apache License 2.0 (see `LICENSE`).
 
 ## Tested functions
 
-| File | Functions |
-|------|-----------|
-| `src/misc/colorUtils.js` | `rgbToHex`, `hexToRgb`, `isHexColor` |
-| `src/logic/rangeUtils.js` | `clamp` |
-| `src/math/roundingUtils.js` | `roundTo` |
-| `src/misc/fileUtils.js` | `getExtension`, `removeExtension` |
-| `src/dates/formatDateUtils.js` | `formatDate`, `formatTime` |
-| `src/validation/numberValidationUtils.js` | `inRange` |
+| File                                      | Functions                            |
+| ----------------------------------------- | ------------------------------------ |
+| `src/misc/colorUtils.js`                  | `rgbToHex`, `hexToRgb`, `isHexColor` |
+| `src/logic/rangeUtils.js`                 | `clamp`                              |
+| `src/math/roundingUtils.js`               | `roundTo`                            |
+| `src/misc/fileUtils.js`                   | `getExtension`, `removeExtension`    |
+| `src/dates/formatDateUtils.js`            | `formatDate`, `formatTime`           |
+| `src/validation/numberValidationUtils.js` | `inRange`                            |
 
 Coverage is measured only for these six files. The remaining library files are intentionally not tested.
 
